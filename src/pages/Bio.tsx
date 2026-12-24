@@ -27,7 +27,7 @@ export default function Bio(): JSX.Element {
         title="Hi, I'm Abhay"
         subtitle={
           <div className="bio-subtitle">
-            <p>I want to become (at least rudimentarily) good at everything!</p>
+            <p>I'm going to become (at least somewhat) good at everything.</p>
             <p className="bio-list-intro">I've previously:</p>
             <ul>
               <li>
